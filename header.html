@@ -1,0 +1,69 @@
+   <!-- Navbar Starts -->
+  <header class="navbar-area">
+    <nav class="navbar navbar-expand-lg bg-black bg-opacity-50">
+      <div class="container d-flex justify-content-between align-items-center">
+        <!-- Logo -->
+        <a class="navbar-brand" href="/">
+          <img src="./assets/Images/nav-logo.png" alt="logo" width="172" height="80" />
+        </a>
+
+        <!-- Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto text-center d-flex flex-lg-row flex-column align-items-lg-center gap-lg-4">
+            <!--<li class="nav-item">
+              <a class="nav-link text-white" href="#">Why Effica</a>
+            </li>-->
+            <li class="nav-item">
+              <a class="nav-link text-white" href="/care-solution.html">Care Solutions</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link text-white" href="/threaded">Threaded</a>
+            </li>
+            <!--<li class="nav-item">
+              <a class="nav-link text-white" href="#">Learning Lab</a>
+            </li>-->
+            <li class="nav-item">
+              <a class="nav-link text-white" href="about.html">About Us</a>
+            </li>
+
+            <!-- Mobile Buttons -->
+            <div class="d-flex d-lg-none flex-column align-items-center gap-3 mt-3">
+              <button onclick="window.location.href='/clarityq';" class="btn border border-white text-white rounded-pill w-50" style="background: transparent">
+                Start with ClarityQ
+              </button>
+            
+            </div>
+          </ul>
+        </div>
+
+        <!-- Desktop Buttons -->
+        <div class="d-none d-lg-flex gap-2">
+          <button onclick="window.location.href='/clarityq';" class="btn border border-white text-white rounded-pill"
+            style="width: 208px; height: 62px; background: transparent">
+            Start with ClarityQ
+          </button>
+          
+        </div>
+      </div>
+    </nav>
+  </header>
+   <!-- JavaScript for toggler -->
+  <script>
+    const toggler = document.querySelector(".navbar-toggler");
+    const navbarCollapse = document.getElementById("navbarNav");
+
+    navbarCollapse.addEventListener("show.bs.collapse", () => {
+      toggler.classList.add("open");
+    });
+
+    navbarCollapse.addEventListener("hidden.bs.collapse", () => {
+      toggler.classList.remove("open");
+    });
+  </script>
